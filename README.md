@@ -133,4 +133,4 @@ This script provides options to:
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+Project code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
